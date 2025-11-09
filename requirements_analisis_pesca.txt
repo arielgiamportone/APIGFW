@@ -1,0 +1,44 @@
+# Requirements para Análisis de Datos Pesqueros con GFW
+# Proyecto: Análisis de Actividad Pesquera en Argentina
+
+# Core Data Science
+numpy>=1.24.0
+pandas>=2.0.0
+scipy>=1.10.0
+
+# Visualización
+matplotlib>=3.7.0
+seaborn>=0.12.0
+plotly>=5.14.0
+
+# API y Web
+requests>=2.31.0
+urllib3>=2.0.0
+
+# Geoespacial
+geopandas>=0.13.0
+folium>=0.14.0
+shapely>=2.0.0
+
+# Jupyter
+jupyter>=1.0.0
+ipykernel>=6.20.0
+ipywidgets>=8.0.0
+
+# Exportación
+openpyxl>=3.1.0
+xlsxwriter>=3.1.0
+reportlab>=4.0.0
+
+# Utilidades
+python-dateutil>=2.8.0
+pytz>=2023.3
+tqdm>=4.65.0
+
+# Opcional: Machine Learning (para futuras extensiones)
+scikit-learn>=1.3.0
+xgboost>=1.7.0
+
+# Opcional: Dashboard (para futuras extensiones)
+streamlit>=1.28.0
+dash>=2.11.0

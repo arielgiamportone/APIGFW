@@ -1,0 +1,297 @@
+# 🐟 Análisis de Datos Pesqueros con Python y Global Fishing Watch
+
+<div align="center">
+
+![Python](https://img.shields.io/badge/Python-3.8%2B-blue)
+![License](https://img.shields.io/badge/License-MIT-green)
+![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-orange)
+![Status](https://img.shields.io/badge/Status-Activo-success)
+
+**Proyecto educativo para análisis de datos pesqueros utilizando técnicas de Ciencia de Datos**
+
+[Características](#-características) • [Instalación](#-instalación-rápida) • [Uso](#-uso) • [Documentación](#-documentación) • [Comunidad](#-comunidad)
+
+</div>
+
+---
+
+## 📖 Descripción
+
+Proyecto educativo desarrollado para la comunidad **"Pesqueros en IA"** que demuestra cómo aplicar técnicas de Ciencia de Datos al análisis de la actividad pesquera en Argentina utilizando datos de **Global Fishing Watch**.
+
+### 🎯 ¿Qué aprenderás?
+
+- ✅ **Consumo de APIs RESTful** - Conectar y extraer datos de servicios web
+- ✅ **ETL Pipeline** - Extracción, transformación y carga de datos
+- ✅ **Análisis Exploratorio (EDA)** - Descubrir patrones en datos pesqueros
+- ✅ **Visualización de Datos** - Crear gráficos profesionales con Matplotlib y Seaborn
+- ✅ **Análisis Geoespacial** - Trabajar con coordenadas y zonas de pesca
+- ✅ **Mejores Prácticas** - Código limpio, documentado y reproducible
+
+---
+
+## 🌟 Características
+
+### 📊 Análisis Completo
+- Procesamiento de datos de embarcaciones pesqueras
+- Análisis temporal de actividad pesquera
+- Visualizaciones geoespaciales
+- Estadísticas descriptivas y patrones
+
+### 🛠️ Herramientas Utilizadas
+- **Python 3.8+** - Lenguaje principal
+- **Pandas** - Manipulación de datos
+- **NumPy** - Computación numérica
+- **Matplotlib & Seaborn** - Visualización
+- **Jupyter Notebook** - Análisis interactivo
+- **Requests** - Consumo de APIs
+
+### 📚 Contenido Educativo
+- Notebook interactivo con explicaciones paso a paso
+- Código comentado en español
+- Datos sintéticos realistas para practicar
+- Ejercicios propuestos
+- Referencias y recursos adicionales
+
+---
+
+## 🚀 Instalación Rápida
+
+### Prerrequisitos
+- Python 3.8 o superior
+- pip (gestor de paquetes de Python)
+- Git (opcional)
+
+### Pasos
+
+1️⃣ **Clonar el repositorio**
+```bash
+git clone https://github.com/arielgiamportone/APIGFW.git
+cd APIGFW
+```
+
+2️⃣ **Crear entorno virtual** (recomendado)
+```bash
+# Windows
+python -m venv env
+env\Scripts\activate
+
+# Linux/Mac
+python3 -m venv env
+source env/bin/activate
+```
+
+3️⃣ **Instalar dependencias**
+```bash
+pip install -r requirements_analisis_pesca.txt
+```
+
+4️⃣ **Iniciar Jupyter Notebook**
+```bash
+jupyter notebook analisis_pesca_argentina.ipynb
+```
+
+---
+
+## 💻 Uso
+
+### Opción 1: Notebook Interactivo (Recomendado para aprendizaje)
+
+Abre `analisis_pesca_argentina.ipynb` en Jupyter Notebook o VS Code:
+
+```bash
+jupyter notebook analisis_pesca_argentina.ipynb
+```
+
+El notebook incluye:
+- ✅ Datos sintéticos listos para usar (no requiere API key)
+- ✅ Explicaciones detalladas de cada paso
+- ✅ Visualizaciones automáticas
+- ✅ Análisis completo de principio a fin
+
+### Opción 2: Script con API Real (Requiere API key)
+
+```python
+python gfw_api_example.py
+```
+
+**Nota:** Para usar la API real de Global Fishing Watch:
+1. Solicita tu API key en: https://globalfishingwatch.org/our-apis/
+2. Configura tu key en `gfw_api_example.py`
+3. Lee `NOTA_API_GFW.md` para entender las limitaciones actuales
+
+---
+
+## 📂 Estructura del Proyecto
+
+```
+APIGFW/
+│
+├── 📓 analisis_pesca_argentina.ipynb    # Notebook principal ⭐
+├── 🐍 gfw_api_example.py                # Script de ejemplo con API
+├── 🐍 apiV3.py                          # Ejemplos API v3
+├── 📋 requirements_analisis_pesca.txt   # Dependencias Python
+│
+├── 📖 README.md                         # Este archivo
+├── 📖 LEEME_PRIMERO.md                  # Guía inicial
+├── 📖 GUIA_INICIO_RAPIDO.md             # Inicio rápido
+├── 📖 README_ANALISIS_PESCA.md          # Documentación detallada
+├── 📖 NOTA_API_GFW.md                   # Notas sobre la API
+│
+├── 📁 data/                             # Datos generados (git ignorado)
+│   ├── vessels_argentina.csv
+│   ├── fishing_activity_argentina.csv
+│   └── reporte_pesca_argentina.html
+│
+└── 📁 env/                              # Entorno virtual (git ignorado)
+```
+
+---
+
+## 📊 Ejemplos de Análisis
+
+### Distribución de Embarcaciones por Tipo
+![Ejemplo de gráfico](https://via.placeholder.com/600x300?text=Distribución+de+Embarcaciones)
+
+### Actividad Pesquera por Zona Geográfica
+![Ejemplo de mapa](https://via.placeholder.com/600x300?text=Mapa+de+Actividad+Pesquera)
+
+### Serie Temporal de Horas de Pesca
+![Ejemplo de serie temporal](https://via.placeholder.com/600x300?text=Serie+Temporal)
+
+---
+
+## 📚 Documentación
+
+- **[LEEME_PRIMERO.md](LEEME_PRIMERO.md)** - Guía de inicio para nuevos usuarios
+- **[GUIA_INICIO_RAPIDO.md](GUIA_INICIO_RAPIDO.md)** - Pasos rápidos para comenzar
+- **[README_ANALISIS_PESCA.md](README_ANALISIS_PESCA.md)** - Documentación detallada del análisis
+- **[NOTA_API_GFW.md](NOTA_API_GFW.md)** - Información sobre la API de Global Fishing Watch
+
+---
+
+## 🎓 Para Educadores
+
+Este proyecto es ideal para:
+
+### Cursos y Talleres
+- Introducción a Python para Ciencia de Datos
+- Análisis de Datos Pesqueros
+- Visualización de Datos
+- APIs y Web Scraping
+- Análisis Geoespacial
+
+### Niveles
+- **Principiante**: Sigue el notebook paso a paso
+- **Intermedio**: Modifica los análisis y crea nuevas visualizaciones
+- **Avanzado**: Conecta con la API real y expande el análisis
+
+### Ejercicios Propuestos
+
+1. **Análisis Adicional**
+   - Crear nuevas visualizaciones
+   - Analizar correlaciones entre variables
+   - Identificar outliers
+
+2. **Expansión de Datos**
+   - Agregar datos climáticos
+   - Incluir datos económicos
+   - Cruzar con datos del CFP (Consejo Federal Pesquero)
+
+3. **Machine Learning**
+   - Predecir zonas de alta actividad
+   - Clasificar tipos de embarcaciones
+   - Detectar anomalías
+
+---
+
+## 🤝 Comunidad
+
+### Pesqueros en IA
+
+Este proyecto es parte de la comunidad **"Pesqueros en IA"**, donde profesionales del sector pesquero aprenden y aplican Inteligencia Artificial y Ciencia de Datos.
+
+### Cómo Contribuir
+
+¡Las contribuciones son bienvenidas! Ver [CONTRIBUTING.md](CONTRIBUTING.md) para más detalles.
+
+1. Fork el proyecto
+2. Crea una rama para tu feature (`git checkout -b feature/AmazingFeature`)
+3. Commit tus cambios (`git commit -m 'Add some AmazingFeature'`)
+4. Push a la rama (`git push origin feature/AmazingFeature`)
+5. Abre un Pull Request
+
+### Reportar Problemas
+
+Si encuentras algún problema o tienes sugerencias:
+- Abre un [Issue](https://github.com/arielgiamportone/APIGFW/issues)
+- Describe el problema claramente
+- Incluye pasos para reproducirlo
+
+---
+
+## 📜 Licencia
+
+Este proyecto está bajo la Licencia MIT. Ver [LICENSE](LICENSE) para más detalles.
+
+```
+MIT License - Puedes usar, modificar y distribuir libremente este código.
+```
+
+---
+
+## 👥 Autores
+
+- **Ing. Pesquero Ariel Luján Giamportone** - *Creador del proyecto* - [GitHub](https://github.com/arielgiamportone)
+- **Universidad Tecnológica Nacional FRCh y FRTDF - Argentina**
+- **Comunidad Pesqueros en IA** - *Colaboradores*
+
+---
+
+## 🙏 Agradecimientos
+
+- **Global Fishing Watch** por proporcionar acceso a datos pesqueros
+- **Comunidad Pesqueros en IA** por el apoyo y feedback
+- Todos los contribuidores que hacen posible este proyecto
+
+---
+
+## 📞 Contacto
+
+- **Autor**: Ing. Pesquero Ariel Luján Giamportone
+- **Institución**: Universidad Tecnológica Nacional FRCh y FRTDF - Argentina
+- **Comunidad**: Pesqueros en IA
+- **Issues**: [GitHub Issues](https://github.com/arielgiamportone/APIGFW/issues)
+- **Linked in**: https://www.linkedin.com/in/agiamportone/
+
+---
+
+## 🔗 Enlaces Útiles
+
+### Recursos de Global Fishing Watch
+- [Sitio Web Oficial](https://globalfishingwatch.org/)
+- [Documentación de API](https://globalfishingwatch.org/our-apis/documentation)
+- [Portal de Datos](https://globalfishingwatch.org/data-download/)
+- [Mapa Interactivo](https://globalfishingwatch.org/map/)
+
+### Aprendizaje de Python y Data Science
+- [Python.org](https://www.python.org/)
+- [Pandas Documentation](https://pandas.pydata.org/docs/)
+- [Matplotlib Gallery](https://matplotlib.org/stable/gallery/index.html)
+- [Seaborn Tutorial](https://seaborn.pydata.org/tutorial.html)
+
+### Datos Pesqueros Argentina
+- [Consejo Federal Pesquero](https://www.argentina.gob.ar/cfp)
+- [Ministerio de Agricultura, Ganadería y Pesca](https://www.argentina.gob.ar/agroindustria)
+
+---
+
+<div align="center">
+
+**⭐ Si este proyecto te resulta útil, considera darle una estrella en GitHub ⭐**
+
+Hecho con 💙 por la comunidad Pesqueros en IA
+
+[⬆ Volver arriba](#-análisis-de-datos-pesqueros-con-python-y-global-fishing-watch)
+
+</div>
