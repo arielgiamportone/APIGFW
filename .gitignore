@@ -104,7 +104,10 @@ celerybeat.pid
 *.sage.py
 
 # Environments
+# Credenciales locales (la API key de GFW va en .env, nunca en el código)
 .env
+.env.*
+!.env.example
 .venv
 env/
 venv/

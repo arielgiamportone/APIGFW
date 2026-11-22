@@ -1,13 +1,59 @@
 """
 Script de ejemplo para conectar con Global Fishing Watch API
 Este script muestra cómo conectar con la API real de GFW
-(Requiere API key - solicitar en https://globalfishingwatch.org/our-apis/)
+(Requiere API key - solicitar en https://globalfishingwatch.org/our-apis/tokens)
+
+La API key se lee de la variable de entorno GFW_API_KEY (o de un fichero
+.env en el directorio del proyecto; ver .env.example).
+Nunca escribas la clave directamente en el código.
 """
 
+import os
+import sys
 import requests
 import pandas as pd
 from datetime import datetime, timedelta
 import json
+
+try:
+    from dotenv import load_dotenv
+except ImportError:  # python-dotenv es opcional: basta con exportar la variable
+    load_dotenv = None
+
+
+def get_api_key():
+    """
+    Obtiene la API key de GFW desde la variable de entorno GFW_API_KEY.
+
+    Si existe un fichero .env junto a este script, se carga primero
+    (requiere python-dotenv). Si la variable no está definida o está vacía,
+    el script termina con un mensaje que explica cómo configurarla.
+    Nunca se usa un valor por defecto.
+
+    Returns:
+        str: La API key.
+    """
+    if load_dotenv is not None:
+        load_dotenv(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".env"))
+
+    api_key = os.environ.get("GFW_API_KEY", "").strip()
+    if not api_key:
+        sys.exit(
+            "\n❌ ERROR: no se encontró la variable de entorno GFW_API_KEY.\n"
+            "\n"
+            "   Este script necesita un token de la API de Global Fishing Watch.\n"
+            "   1. Crea una cuenta y genera un token en:\n"
+            "      https://globalfishingwatch.org/our-apis/tokens\n"
+            "   2. Configúralo de una de estas formas:\n"
+            "      • Variable de entorno:\n"
+            "          Linux/Mac:   export GFW_API_KEY='tu_token'\n"
+            "          Windows:     set GFW_API_KEY=tu_token\n"
+            "      • Fichero .env: copia .env.example a .env y pega tu token\n"
+            "        (requiere: pip install python-dotenv).\n"
+            "\n"
+            "   Nunca escribas el token directamente en el código.\n"
+        )
+    return api_key
 
 class GlobalFishingWatchAPI:
     """
@@ -252,16 +298,10 @@ def main():
     print("EJEMPLO DE USO: Global Fishing Watch API")
     print("=" * 70)
     
-    # IMPORTANTE: Reemplaza None con tu API key real
-    # Solicítala en: https://globalfishingwatch.org/our-apis/
-    API_KEY = "***REMOVED***"  # <-- COLOCAR TU API KEY AQUÍ
-    
-    if not API_KEY:
-        print("\n⚠️  NOTA: Este ejemplo requiere una API key de GFW")
-        print("   Solicítala en: https://globalfishingwatch.org/our-apis/")
-        print("\n   Para fines educativos, usa el notebook principal")
-        print("   que contiene datos sintéticos.\n")
-        return
+    # La API key se lee de la variable de entorno GFW_API_KEY (ver .env.example).
+    # Si no está configurada, get_api_key() termina el script con instrucciones.
+    # Solicítala en: https://globalfishingwatch.org/our-apis/tokens
+    API_KEY = get_api_key()
     
     # Inicializar cliente
     gfw = GlobalFishingWatchAPI(api_key=API_KEY)

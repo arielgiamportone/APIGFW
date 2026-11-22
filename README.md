@@ -111,14 +111,57 @@ El notebook incluye:
 
 ### Opción 2: Script con API Real (Requiere API key)
 
-```python
+```bash
 python gfw_api_example.py
 ```
 
-**Nota:** Para usar la API real de Global Fishing Watch:
-1. Solicita tu API key en: https://globalfishingwatch.org/our-apis/
-2. Configura tu key en `gfw_api_example.py`
-3. Lee `NOTA_API_GFW.md` para entender las limitaciones actuales
+El script lee la API key de la variable de entorno `GFW_API_KEY`. Si no está
+configurada, se detiene con un mensaje de error explicando cómo hacerlo.
+**Nunca escribas la clave en el código ni la subas al repositorio.**
+
+#### 🔑 Cómo obtener un token de Global Fishing Watch
+
+1. Crea una cuenta gratuita en https://globalfishingwatch.org/ (o inicia sesión).
+2. Entra en el portal de tokens: https://globalfishingwatch.org/our-apis/tokens
+3. Pulsa **"Create new token"**, ponle un nombre (por ejemplo `APIGFW`) y
+   acepta los términos de uso.
+4. Copia el token generado (es un texto largo que empieza por `eyJ...`).
+   Trátalo como una contraseña: si se filtra, revócalo desde ese mismo portal
+   y genera uno nuevo.
+
+#### ⚙️ Cómo configurar el token
+
+**Opción A – fichero `.env`** (recomendado; requiere `python-dotenv`, incluido en
+`requirements_analisis_pesca.txt`):
+
+```bash
+cp .env.example .env        # Windows: copy .env.example .env
+```
+
+Edita `.env` y sustituye `tu_clave_aqui` por tu token:
+
+```
+GFW_API_KEY=tu_clave_aqui
+```
+
+El fichero `.env` está en `.gitignore`, así que no se subirá a Git.
+
+**Opción B – variable de entorno:**
+
+```bash
+# Linux/Mac
+export GFW_API_KEY='tu_token'
+
+# Windows (cmd)
+set GFW_API_KEY=tu_token
+
+# Windows (PowerShell)
+$env:GFW_API_KEY = 'tu_token'
+```
+
+Después ejecuta `python gfw_api_example.py` (o `python apiV3.py`, que usa la
+misma variable). Más información sobre la API y sus limitaciones en
+https://globalfishingwatch.org/our-apis/documentation
 
 ---
 
@@ -131,6 +174,7 @@ APIGFW/
 ├── 🐍 gfw_api_example.py                # Script de ejemplo con API
 ├── 🐍 apiV3.py                          # Ejemplos API v3
 ├── 📋 requirements_analisis_pesca.txt   # Dependencias Python
+├── 🔑 .env.example                      # Plantilla para la API key (copiar a .env)
 │
 ├── 📖 README.md                         # Este archivo
 ├── 📖 LEEME_PRIMERO.md                  # Guía inicial

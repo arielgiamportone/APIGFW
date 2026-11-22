@@ -3,12 +3,19 @@ Global Fishing Watch API v3 - Cliente completo
 Documentación: https://globalfishingwatch.org/our-apis/documentation
 """
 
+import os
 import requests
 import pandas as pd
 import json
 from datetime import datetime, timedelta
 from typing import Optional, Dict, List, Union
 import time
+
+try:
+    from dotenv import load_dotenv
+    load_dotenv(os.path.join(os.path.dirname(os.path.abspath(__file__)), ".env"))
+except ImportError:  # python-dotenv es opcional: basta con exportar la variable
+    pass
 
 
 class GFWAPIv3:
@@ -464,13 +471,15 @@ def ejemplo_completo():
     print("GLOBAL FISHING WATCH API v3 - EJEMPLO DE USO")
     print("=" * 70)
     
-    # IMPORTANTE: Coloca tu API token aquí
+    # El token se lee de la variable de entorno GFW_API_KEY (ver .env.example).
     # Obtenerlo en: https://globalfishingwatch.org/our-apis/tokens
-    API_TOKEN = None  # <-- COLOCAR TU TOKEN AQUÍ
+    # Nunca escribas el token directamente en el código.
+    API_TOKEN = os.environ.get("GFW_API_KEY", "").strip() or None
     
     if not API_TOKEN:
         print("\n⚠️  NOTA: Para usar la API real, necesitas un token")
         print("   Obtenerlo en: https://globalfishingwatch.org/our-apis/tokens")
+        print("   Configúralo en la variable de entorno GFW_API_KEY (ver .env.example)")
         print("\n   Algunos endpoints públicos pueden funcionar sin token.\n")
     
     # Inicializar cliente

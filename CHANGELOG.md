@@ -7,6 +7,18 @@ y este proyecto adhiere a [Semantic Versioning](https://semver.org/lang/es/).
 
 ---
 
+## [1.0.1] - 2025-11-22
+
+### 🔒 Seguridad
+
+- `gfw_api_example.py` y `apiV3.py` leen la API key de Global Fishing Watch
+  desde la variable de entorno `GFW_API_KEY` (o un fichero `.env`) en lugar de
+  tenerla escrita en el código. Si falta, `gfw_api_example.py` termina con un
+  mensaje que explica cómo configurarla.
+- Nuevo `.env.example` como plantilla; `.env` está excluido en `.gitignore`.
+- `python-dotenv` añadido a `requirements_analisis_pesca.txt`.
+- README: instrucciones para obtener y configurar el token de GFW.
+
 ## [1.0.0] - 2025-11-09
 
 ### 🎉 Lanzamiento Inicial
