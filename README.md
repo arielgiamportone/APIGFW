@@ -1,3 +1,7 @@
+<img src="assets/banner.webp" width="100%" alt="Banner de APIGFW"/>
+
+<p align="center"><b>Español</b> · <a href="README.en.md">English</a></p>
+
 # 🐟 Análisis de Datos Pesqueros con Python y Global Fishing Watch
 
 <div align="center">
@@ -177,7 +181,6 @@ APIGFW/
 ├── 🔑 .env.example                      # Plantilla para la API key (copiar a .env)
 │
 ├── 📖 README.md                         # Este archivo
-├── 📖 LEEME_PRIMERO.md                  # Guía inicial
 ├── 📖 GUIA_INICIO_RAPIDO.md             # Inicio rápido
 ├── 📖 README_ANALISIS_PESCA.md          # Documentación detallada
 ├── 📖 NOTA_API_GFW.md                   # Notas sobre la API
@@ -194,20 +197,21 @@ APIGFW/
 
 ## 📊 Ejemplos de Análisis
 
+> Gráficos generados por el notebook `analisis_pesca_argentina.ipynb` con **datos sintéticos** basados en patrones reales, para practicar sin credenciales de la API.
+
 ### Distribución de Embarcaciones por Tipo
-![Ejemplo de gráfico](https://via.placeholder.com/600x300?text=Distribución+de+Embarcaciones)
+<img src="assets/example-vessels.webp" width="100%" alt="Distribución de embarcaciones por tipo y bandera"/>
 
 ### Actividad Pesquera por Zona Geográfica
-![Ejemplo de mapa](https://via.placeholder.com/600x300?text=Mapa+de+Actividad+Pesquera)
+<img src="assets/example-map.webp" width="100%" alt="Mapa de la actividad pesquera y actividad por zona geográfica"/>
 
 ### Serie Temporal de Horas de Pesca
-![Ejemplo de serie temporal](https://via.placeholder.com/600x300?text=Serie+Temporal)
+<img src="assets/example-activity.webp" width="100%" alt="Actividad pesquera por mes, zona, tipo de embarcación y día de la semana"/>
 
 ---
 
 ## 📚 Documentación
 
-- **[LEEME_PRIMERO.md](LEEME_PRIMERO.md)** - Guía de inicio para nuevos usuarios
 - **[GUIA_INICIO_RAPIDO.md](GUIA_INICIO_RAPIDO.md)** - Pasos rápidos para comenzar
 - **[README_ANALISIS_PESCA.md](README_ANALISIS_PESCA.md)** - Documentación detallada del análisis
 - **[NOTA_API_GFW.md](NOTA_API_GFW.md)** - Información sobre la API de Global Fishing Watch
