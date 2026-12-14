@@ -7,6 +7,14 @@ y este proyecto adhiere a [Semantic Versioning](https://semver.org/lang/es/).
 
 ---
 
+## [Sin publicar]
+
+### Agregado
+
+- `portal.yaml`: manifiesto que leen el Portal de datos pesqueros (UTN) y los demás proyectos: versión,
+  estado (línea de investigación), clientes de Python y relación con MarArg. Una prueba en GitHub Actions
+  comprueba que coincida con el código y con este registro.
+
 ## [1.0.1] - 2025-11-22
 
 ### 🔒 Seguridad

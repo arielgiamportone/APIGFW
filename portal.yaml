@@ -1,0 +1,38 @@
+# Manifiesto para el Portal de datos pesqueros (UTN) y los demás proyectos del ecosistema.
+# Formato «manifiesto-portal/1»: el portal lo lee de la rama principal para saber qué versión hay, qué
+# ofrece y qué cambió. Se actualiza en el mismo PR que cambia la versión; tests/test_portal.py comprueba
+# que coincida con el código y con CHANGELOG.md.
+formato: manifiesto-portal/1
+id: apigfw
+nombre: Esfuerzo pesquero (Global Fishing Watch)
+modulo: Línea de I+D
+version: 1.0.1                       # = última versión de CHANGELOG.md
+fecha: 2025-11-22
+estado: investigacion                # entra al portal si mejora los pronósticos de MarArg o aporta indicadores propios
+cambios: CHANGELOG.md
+doi: null
+licencia: {codigo: MIT, datos: "Global Fishing Watch (términos de uso de su API)"}
+
+requisitos:
+  credencial: GFW_API_KEY            # token gratuito de Global Fishing Watch; nunca en el código
+
+interfaces:
+  cliente_python:                    # biblioteca, no servicio: no hay API propia que despertar
+    - modulo: apiV3.py
+      clase: GFWAPIv3
+      estabilidad: experimental
+      metodos: [search_vessels, get_vessel_info, get_vessel_events, search_events, get_fishing_effort,
+                get_vessel_insights, get_argentina_fishing_data, to_dataframe]
+    - modulo: gfw_api_example.py
+      clase: GlobalFishingWatchAPI
+      estabilidad: didactico
+      metodos: [get_vessel_info, search_vessels, get_vessel_events, search_vessels_by_area, get_fishing_effort]
+  notebook: analisis_pesca_argentina.ipynb
+
+relaciones:
+  - proyecto: mararg
+    por: flotas y puertos
+    nota: horas de pesca por flota (AIS) como variable candidata para los pronósticos de desembarque
+
+fuentes:
+  - {nombre: "Global Fishing Watch API v3", url: "https://globalfishingwatch.org/our-apis/documentation"}

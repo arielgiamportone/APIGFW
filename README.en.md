@@ -279,6 +279,12 @@ If you find a problem or have suggestions:
 
 ---
 
+## 🧭 Integration with other projects
+
+This client is an R&D line of the Fisheries Data Portal proposed to UTN, together with MarArg, CFP Audit Intelligence and Trawl Design Lab. [`portal.yaml`](portal.yaml) states its version, status and what it offers; a test checks it against the code.
+
+---
+
 ## 📜 License
 
 This project is licensed under the MIT License. See [LICENSE](LICENSE) for more details.
