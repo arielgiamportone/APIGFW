@@ -278,6 +278,12 @@ Si encuentras algún problema o tienes sugerencias:
 
 ---
 
+## 🧭 Integración con otros proyectos
+
+Este cliente es una línea de I+D del Portal de datos pesqueros que se propone a la UTN, junto con MarArg, CFP Audit Intelligence y Trawl Design Lab. [`portal.yaml`](portal.yaml) declara su versión, su estado y qué ofrece; una prueba comprueba que coincida con el código.
+
+---
+
 ## 📜 Licencia
 
 Este proyecto está bajo la Licencia MIT. Ver [LICENSE](LICENSE) para más detalles.
